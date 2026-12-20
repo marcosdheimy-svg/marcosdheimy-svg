@@ -1,6 +1,4 @@
-# Olá! Eu sou o Marcos 👋🌱
-
-Estudante de **Agronomia** na **Universidade Federal do Maranhão (UFMA)**, campus de Chapadinha-MA, e membro do grupo de pesquisa **AGROcarbon**.
+Sou estudante de **Agronomia** na **Universidade Federal do Maranhão (UFMA)**, campus de Chapadinha-MA, e membro do grupo de pesquisa **AGROcarbon**.
 
 ## 🔬 Com o que eu trabalho
 - Carbono no solo e emissões de gases de efeito estufa na agropecuária
